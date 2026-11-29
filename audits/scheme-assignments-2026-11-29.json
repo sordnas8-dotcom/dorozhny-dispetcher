@@ -1,0 +1,50 @@
+{
+  "checked_records": 112,
+  "corrected_attachments": 5,
+  "unique_schemes_after": 109,
+  "pdf_files_deleted": 0,
+  "changes": [
+    {
+      "id": "da4f121d-d971-4123-9e43-8c98ee75fb26",
+      "filename": "ДЭУ-14 Марьино-Саларьево Зима 2026-27.pdf",
+      "from": "ДЭУ-13",
+      "to": "ДЭУ-14",
+      "action": "remove_wrong_duplicate",
+      "retained_id": "671faa1c-e8d5-49d4-bf1e-a34297963150"
+    },
+    {
+      "id": "81066fdb-7622-4a08-9d79-3edaab7c0ccf",
+      "filename": "ДЭУ 14 Остафьевское шоссе Зима 2026-27.pdf",
+      "from": "ДЭУ-13",
+      "to": "ДЭУ-14",
+      "action": "remove_wrong_duplicate",
+      "retained_id": "2f702f98-1eae-4359-97a7-9aff59d0cb74"
+    },
+    {
+      "id": "ed7d36e0-8881-400f-a477-3d9e2d97925e",
+      "filename": "ДЭУ -14 Колужское ш.-Варшавское ш. Зима 2026-27.pdf",
+      "from": "ДЭУ-13",
+      "to": "ДЭУ-14",
+      "action": "remove_wrong_duplicate",
+      "retained_id": "35bae998-976f-431c-a468-c5b295d74c05"
+    },
+    {
+      "id": "4296ad93-02a8-4ec3-a074-8dd1a45eabad",
+      "filename": "ДЭУ-13. СВХ (ЧАСТЬ 1). Зима 2026-27..pdf",
+      "from": "ДЭУ-12 ЮГ",
+      "to": "ДЭУ-13",
+      "action": "reassign"
+    },
+    {
+      "id": "80060d6c-a079-4e06-8bc2-b768af0d2efb",
+      "filename": "ДЭУ-13, СВХ ЧАСТЬ 2 до Энтузиастов Зима 2026-27.pdf",
+      "from": "ДЭУ-12 ЮГ",
+      "to": "ДЭУ-13",
+      "action": "reassign"
+    }
+  ],
+  "missing_departments": [
+    "ДЭУ-12 ЮГ"
+  ],
+  "evidence": "PDF title headings, original filenames, SHA-256 equality for duplicate files, department title objects"
+}
