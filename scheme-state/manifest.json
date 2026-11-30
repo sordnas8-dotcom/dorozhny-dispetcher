@@ -1415,5 +1415,20 @@
     "tiles": [],
     "width": 0,
     "height": 0
+  },
+  {
+    "id": "6944450f-947d-4c7e-83b3-59f4bc06e647",
+    "department": "ДЭУ-12 ЮГ",
+    "name": "ЮГ Варшавское шоссе",
+    "season": "Зима 2026–2027",
+    "filename": "ДЭУ-12 ЮГ Варшавское шоссе Зима 2026-27.pdf",
+    "bytes": 2731722,
+    "pdf": "resources/schemes/6944450f-947d-4c7e-83b3-59f4bc06e647-694264be-9117-4684-99ba-22bcaf23d066.pdf",
+    "width": 0,
+    "height": 0,
+    "tiles": [],
+    "created": "2026-11-30T07:19:52.385Z",
+    "thumbnail": "resources/schemes/6944450f-947d-4c7e-83b3-59f4bc06e647-694264be-9117-4684-99ba-22bcaf23d066.jpg",
+    "previous": []
   }
 ]
