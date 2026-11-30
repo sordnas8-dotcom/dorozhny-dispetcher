@@ -1,0 +1,172 @@
+[
+  {
+    "path": "resources/regulations/document-02.pdf",
+    "parts": [
+      "regulation-assets/document-02/part-000",
+      "regulation-assets/document-02/part-001"
+    ],
+    "bytes": 13881453,
+    "sha256": "e3574e6956c991b04710e18749c42c4b6889508c5d173a76660db557cb243709"
+  },
+  {
+    "path": "resources/regulations/document-19.pdf",
+    "parts": [
+      "regulation-assets/document-19/part-000"
+    ],
+    "bytes": 780928,
+    "sha256": "d2fbf06343a2c2a72a7d95d3320bce809872991b8cc1ef7a5d7f19b0754d3f44"
+  },
+  {
+    "path": "resources/regulations/document-18.doc",
+    "parts": [
+      "regulation-assets/document-18/part-000"
+    ],
+    "bytes": 66048,
+    "sha256": "d8460eaa19a846f86b142ecbc7ea5017ad1c6af314ca3eb2f207e8f622eec1db"
+  },
+  {
+    "path": "resources/regulations/document-10.docx",
+    "parts": [
+      "regulation-assets/document-10/part-000"
+    ],
+    "bytes": 16187,
+    "sha256": "3d107de5768dce754a41d9104788bfb489e53d7acc2444a423a97ae5d6b5b5fe"
+  },
+  {
+    "path": "resources/regulations/document-04.pdf",
+    "parts": [
+      "regulation-assets/document-04/part-000"
+    ],
+    "bytes": 498903,
+    "sha256": "5396f0c6e0f52eb292ce98a86f64c508d1118cb061037b45831304508602c8fe"
+  },
+  {
+    "path": "resources/regulations/document-07.pdf",
+    "parts": [
+      "regulation-assets/document-07/part-000",
+      "regulation-assets/document-07/part-001",
+      "regulation-assets/document-07/part-002",
+      "regulation-assets/document-07/part-003",
+      "regulation-assets/document-07/part-004"
+    ],
+    "bytes": 38297099,
+    "sha256": "d7a010ac1b4c1c98003bee1e17fcf6e95b97e90573ca839e4f473e9a910a0297"
+  },
+  {
+    "path": "resources/regulations/document-12.pdf",
+    "parts": [
+      "regulation-assets/document-12/part-000"
+    ],
+    "bytes": 2966106,
+    "sha256": "406186c2db84d71481c0cba194a4b130de37387e796acdcd1c8aa97a0aa79e09"
+  },
+  {
+    "path": "resources/regulations/document-00.pdf",
+    "parts": [
+      "regulation-assets/document-00/part-000"
+    ],
+    "bytes": 1517836,
+    "sha256": "a78ea3b556c22017db07077d13ea3a895b94caa264e488a19cf93a788cf48541"
+  },
+  {
+    "path": "resources/regulations/document-11.pdf",
+    "parts": [
+      "regulation-assets/document-11/part-000",
+      "regulation-assets/document-11/part-001"
+    ],
+    "bytes": 9827766,
+    "sha256": "72bfe0effd53f16df040a3903ffce1fffbe6a040c481dcf0a8f0e88d92aa03ad"
+  },
+  {
+    "path": "resources/regulations/document-15.pdf",
+    "parts": [
+      "regulation-assets/document-15/part-000"
+    ],
+    "bytes": 4839652,
+    "sha256": "7424a3439fd9ed31ec2dea100865dd94d2cbf8e00024391543baea8379b17f6f"
+  },
+  {
+    "path": "resources/regulations/document-08.pdf",
+    "parts": [
+      "regulation-assets/document-08/part-000"
+    ],
+    "bytes": 4596115,
+    "sha256": "f3fc61b3929afa8dd2dfc62f89600efa010721f2ab2c12f3bd6d2bc70a0e90d0"
+  },
+  {
+    "path": "resources/regulations/document-14.pdf",
+    "parts": [
+      "regulation-assets/document-14/part-000"
+    ],
+    "bytes": 3778596,
+    "sha256": "6153462dd061b7c39a445504e6a24c537e8fcdcd716ce93c75541b07f6bb5e36"
+  },
+  {
+    "path": "resources/regulations/document-06.pdf",
+    "parts": [
+      "regulation-assets/document-06/part-000"
+    ],
+    "bytes": 7701568,
+    "sha256": "9a65eb6dee0763235e49cb348dcceccf005a12fa22c6c1dd64cecba44802f0cc"
+  },
+  {
+    "path": "resources/regulations/document-17.pdf",
+    "parts": [
+      "regulation-assets/document-17/part-000"
+    ],
+    "bytes": 4482190,
+    "sha256": "99d7af7afe54aed6bf686011d0b48cce49398a0d183791086d0db388c263873c"
+  },
+  {
+    "path": "resources/regulations/document-16.pdf",
+    "parts": [
+      "regulation-assets/document-16/part-000"
+    ],
+    "bytes": 1596764,
+    "sha256": "5d68c59bf06a7b3a978720ea11330733771b3b7fd38258ce06f258e988d3ecbb"
+  },
+  {
+    "path": "resources/regulations/document-03.xlsx",
+    "parts": [
+      "regulation-assets/document-03/part-000"
+    ],
+    "bytes": 79206,
+    "sha256": "30fe34be455f9e47fba7d0c8113159ed734225cceafd38a5c5eb2a798c12a1ab"
+  },
+  {
+    "path": "resources/regulations/document-01.pdf",
+    "parts": [
+      "regulation-assets/document-01/part-000"
+    ],
+    "bytes": 3606752,
+    "sha256": "25920a80cf26e5aaf5a3c1aa7f1a30134d463c0c20e5cedae3a1dbd292eb92d2"
+  },
+  {
+    "path": "resources/regulations/document-09.pdf",
+    "parts": [
+      "regulation-assets/document-09/part-000"
+    ],
+    "bytes": 6539377,
+    "sha256": "fa02e3b66c99d58372c2ab5279fafe772aa95999018cf3c92b782ea85e9f7dfc"
+  },
+  {
+    "path": "resources/regulations/document-13.pdf",
+    "parts": [
+      "regulation-assets/document-13/part-000",
+      "regulation-assets/document-13/part-001",
+      "regulation-assets/document-13/part-002",
+      "regulation-assets/document-13/part-003",
+      "regulation-assets/document-13/part-004"
+    ],
+    "bytes": 33605653,
+    "sha256": "23a48fe8af17935d5ea3382a56a0307f43f940c4f455f4c495164f2fe9edd92b"
+  },
+  {
+    "path": "resources/regulations/document-05.docx",
+    "parts": [
+      "regulation-assets/document-05/part-000"
+    ],
+    "bytes": 45582,
+    "sha256": "46ff36f1b0fe5a68fdd21640e99770b35b34d157785464ecb47b7e75407e57a3"
+  }
+]

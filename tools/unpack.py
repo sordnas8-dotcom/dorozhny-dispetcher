@@ -20,3 +20,6 @@ for row in json.loads((root/'docs/data/schemes.json').read_text()):
  p=(root/'docs'/row['pdf']).resolve()
  assert p.is_relative_to(root/'docs') and p.is_file(),row['filename']
 print('Pages ready; all indexed PDF files exist.')
+
+from assemble_regulations import assemble
+assemble(root)
