@@ -117,19 +117,6 @@
     "tiles": []
   },
   {
-    "id": "deu15-a101-podyezdy-winter-2026-27",
-    "department": "ДЭУ-15",
-    "name": "А-101 с подъездами к Десне, Воскресенскому и Архангельскому",
-    "season": "Зима 2026–2027",
-    "filename": "ДЭУ-15_А101_с_подъездами_Зима_2026-27.pdf",
-    "pdf": "cleaning-schemes/deu-15/a101-podyezdy/original.pdf",
-    "bytes": 3905808,
-    "pages": 4,
-    "width": 0,
-    "height": 0,
-    "tiles": []
-  },
-  {
     "id": "deu15-monakhovoy-winter-2026-27",
     "department": "ДЭУ-15",
     "name": "Улица Александры Монаховой (схема №53)",
@@ -1481,5 +1468,25 @@
     "created": "2026-12-14T07:17:59.030Z",
     "thumbnail": "resources/schemes/50d2f57f-5a07-4be0-ab7e-a1800429ba23-aaa68f21-4971-4c20-8d37-2203b22ec976.jpg",
     "previous": []
+  },
+  {
+    "id": "deu15-a101-podyezdy-winter-2026-27",
+    "department": "ДЭУ-15",
+    "name": "_А101_с_подъездами_Зима_2026-27",
+    "season": "",
+    "filename": "ДЭУ-15_А101_с_подъездами_Зима_2026-27.pdf",
+    "bytes": 2933361,
+    "pdf": "resources/schemes/deu15-a101-podyezdy-winter-2026-27-387cad0b-ae5d-4958-9dbc-a05001983083.pdf",
+    "width": 0,
+    "height": 0,
+    "tiles": [],
+    "created": "2026-12-14T07:25:06.898Z",
+    "thumbnail": "resources/schemes/deu15-a101-podyezdy-winter-2026-27-387cad0b-ae5d-4958-9dbc-a05001983083.jpg",
+    "previous": [
+      {
+        "pdf": "cleaning-schemes/deu-15/a101-podyezdy/original.pdf",
+        "filename": "ДЭУ-15_А101_с_подъездами_Зима_2026-27.pdf"
+      }
+    ]
   }
 ]
