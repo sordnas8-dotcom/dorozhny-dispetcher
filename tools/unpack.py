@@ -48,7 +48,7 @@ if f'src="./assets/{entry}"' in html:
     import hashlib
     dependencies = ['tow-map-BCc48h1D.js', 'pdf-BZ0yysrA.js']
     modules = {name: (assets / name).read_bytes() for name in [entry, *dependencies]}
-    etag = hashlib.sha256(b'google-tow-odh-20261215' + b''.join(modules.values())).hexdigest()[:12]
+    etag = hashlib.sha256(b'google-tow-compact-v2' + b''.join(modules.values())).hexdigest()[:12]
     names = {name: name[:-3] + '-' + etag + '.js' for name in modules}
     main = modules[entry]
     for dep in dependencies:
@@ -59,17 +59,16 @@ if f'src="./assets/{entry}"' in html:
             fixed = original.replace(b'./' + entry.encode(), b'./' + names[entry].encode())
         (assets / names[dep]).write_bytes(fixed)
         main = main.replace(b'./' + dep.encode(), b'./' + names[dep].encode())
-    # Use the existing Google My Maps branch for tow posts too. Keep the
-    # current workbook as the table source and retain its KML export.
+    # Use the existing Google My Maps branch for tow posts too.
     js = main.decode('utf-8')
     start = js.index('e===`tow`?(0,Q.jsxs)(Q.Fragment,{children:[(0,Q.jsx)(`div`,{className:`ssp-google-actions`')
     end = js.index(':(0,Q.jsxs)(Q.Fragment,{children:[(0,Q.jsxs)(`div`,{className:`ssp-google-actions`', start)
-    button = js[js.index('(0,Q.jsx)(`button`',start):js.index('}),(0,Q.jsx)(C.Suspense',start)]
-    assert 'Jg(r)' in button and '1n-fC1WBV-GJu5ktA1Nv2Q7rP--TueMc' in js
     js = js[:start] + js[end+1:]
-    marker = 'children:`Открыть карту в Google`}),'
-    assert js.count(marker) == 1
-    js = js.replace(marker, marker + 'e===`tow`&&' + button + ',')
+    # Only the tow tab should go directly from filters to the Google map.
+    banner = 'e===`tow`&&(0,Q.jsxs)(`p`,{className:`import-alert`,children:[`Таблица: `,r.filename]}),'
+    actions = '(0,Q.jsxs)(`div`,{className:`ssp-google-actions`'
+    assert js.count(banner) == js.count(actions) == 1
+    js = js.replace(banner, '').replace(actions, 'e!==`tow`&&' + actions)
     # List the December amendment immediately after the main ODH regulation.
     amendment = {
         "id": "odh-20261215",
