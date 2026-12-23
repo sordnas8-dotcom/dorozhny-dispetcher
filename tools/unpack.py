@@ -38,3 +38,26 @@ if 'src="./orp.js' not in html:
     if pos < 0:
         pos = len(html)
     page.write_text(html[:pos] + tag + html[pos:], encoding='utf-8')
+
+# The December data-only update renamed the entry but reused dynamic chunks.
+# Keep one React root. Give the relinked module graph fresh cache keys.
+entry = 'index-ea15d9acfe.js'
+old_entry = 'index-DYJWvuCz.js'
+assets = v2 / 'assets'
+if f'src="./assets/{entry}"' in html:
+    import hashlib
+    dependencies = ['tow-map-BCc48h1D.js', 'pdf-BZ0yysrA.js']
+    modules = {name: (assets / name).read_bytes() for name in [entry, *dependencies]}
+    etag = hashlib.sha256(b'v1' + b''.join(modules.values())).hexdigest()[:12]
+    names = {name: name[:-3] + '-' + etag + '.js' for name in modules}
+    main = modules[entry]
+    for dep in dependencies:
+        original = modules[dep]
+        if b'./' + old_entry.encode() in original:
+            fixed = original.replace(b'./' + old_entry.encode(), b'./' + names[entry].encode())
+        else:
+            fixed = original.replace(b'./' + entry.encode(), b'./' + names[entry].encode())
+        (assets / names[dep]).write_bytes(fixed)
+        main = main.replace(b'./' + dep.encode(), b'./' + names[dep].encode())
+    (assets / names[entry]).write_bytes(main)
+    page.write_text(page.read_text(encoding='utf-8').replace('./assets/' + entry, './assets/' + names[entry]), encoding='utf-8')
