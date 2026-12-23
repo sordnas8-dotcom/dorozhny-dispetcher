@@ -48,7 +48,7 @@ if f'src="./assets/{entry}"' in html:
     import hashlib
     dependencies = ['tow-map-BCc48h1D.js', 'pdf-BZ0yysrA.js']
     modules = {name: (assets / name).read_bytes() for name in [entry, *dependencies]}
-    etag = hashlib.sha256(b'google-tow-v1' + b''.join(modules.values())).hexdigest()[:12]
+    etag = hashlib.sha256(b'google-tow-odh-20261215' + b''.join(modules.values())).hexdigest()[:12]
     names = {name: name[:-3] + '-' + etag + '.js' for name in modules}
     main = modules[entry]
     for dep in dependencies:
@@ -70,6 +70,18 @@ if f'src="./assets/{entry}"' in html:
     marker = 'children:`Открыть карту в Google`}),'
     assert js.count(marker) == 1
     js = js.replace(marker, marker + 'e===`tow`&&' + button + ',')
+    # List the December amendment immediately after the main ODH regulation.
+    amendment = {
+        "id": "odh-20261215",
+        "title": "Изменения от 15.12.2026 № 01-01-14-689/26 к распоряжению № 01-01-14-505/19 — зимняя уборка ОДХ при снегопаде",
+        "filename": "Регламент по ОДХ дополнение от 15.12.2026.pdf",
+        "format": "PDF", "bytes": 1214217, "pages": 2,
+        "href": "resources/regulations/odh-20261215.pdf",
+        "role": "Дополнительный документ"
+    }
+    anchor = '{"id":"document-19",'
+    assert js.count(anchor) == 1
+    js = js.replace(anchor, json.dumps(amendment, ensure_ascii=False) + ',' + anchor)
     main = js.encode('utf-8')
     (assets / names[entry]).write_bytes(main)
     page.write_text(page.read_text(encoding='utf-8').replace('./assets/' + entry, './assets/' + names[entry]), encoding='utf-8')

@@ -168,5 +168,13 @@
     ],
     "bytes": 45582,
     "sha256": "46ff36f1b0fe5a68fdd21640e99770b35b34d157785464ecb47b7e75407e57a3"
+  },
+  {
+    "path": "resources/regulations/odh-20261215.pdf",
+    "parts": [
+      "regulation-assets/odh-20261215/part-000"
+    ],
+    "bytes": 1214217,
+    "sha256": "4aa0c5bb13e012193f971135c3f919b1c5dbc43e05328fafb73c502916237f62"
   }
 ]
